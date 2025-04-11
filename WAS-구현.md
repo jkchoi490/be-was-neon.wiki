@@ -5,7 +5,7 @@
 💡 **웹 서버의 기본 동작 과정**
 
 ### **1. 클라이언트가 HTTP 요청을 보냄**
-[HTTP](https://apple-pineapple-fa9.notion.site/[HTTP](https://apple-pineapple-fa9.notion.site/HTTP-1ce7afc044e98089974edb729ac0fc3e?pvs=73)-1ce7afc044e98089974edb729ac0fc3e?pvs=73)
+[HTTP](https://www.notion.so/HTTP-1ce7afc044e98089974edb729ac0fc3e?pvs=4)
 
 - 브라우저에서 [http://example.com](http://naver.com) 요청을 보냄
 - 요청은 TCP 연결을 통해 웹 서버의 특정 **포트(예: 80, 443, 8080 등)** 로 전달됨
